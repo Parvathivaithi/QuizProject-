@@ -1,0 +1,40 @@
+*{
+    padding: 0%;
+    margin: 0%;
+    box-sizing: border-box;
+}
+.Quiz{
+height: 100vh;
+overflow: hidden;
+
+}
+.Quiz header{
+    display: flex;
+    justify-content: space-between;
+    padding: 1rem 2rem;
+    background-color: rgb(250, 239, 236);
+    color: rgb(5, 4, 4);
+
+}
+.Quiz main{
+    display: flex;
+    justify-content: space-between;
+    padding: 1rem 2rem;
+    background-color: black;
+    color: orangered;
+    height: 80%;
+}
+.Quiz footer{
+    display: flex;
+    justify-content: space-between;
+    padding: 1rem 2rem;
+}
+.Quiz footer button{
+    background-color: black;
+    color: orangered;
+    padding: 1rem 2rem;
+    border-radius: 10px;
+    border: none;
+    margin-left: 10px;
+
+}

@@ -1,0 +1,35 @@
+.SignUp{
+    height: 80vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+      
+}
+.SignUp h1{
+    text-align: center;
+}
+.SignUp form{
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    width: 30%;
+    background-color: rgb(182, 181, 181);
+    height: 70%;
+    padding: 2rem;
+    border-radius: 10px;
+    box-shadow: 5px 3px 5px  black;
+}
+.SignUp form input{
+    padding: 10px;
+    border-radius: 10px;
+    border: none;
+
+}
+input[type=submit]{
+    background-color: rgb(17, 18, 18);
+    color: white;
+}
+input[type=submit]:active{
+    background-color: rgb(7, 225, 113);
+    color: black;
+}

@@ -1,0 +1,107 @@
+[
+    {
+        "id": 1,
+        "question": "Which keyword is used to declare a variable in JavaScript?",
+        "option": ["var", "let", "const", "int", "declare"],
+        "correctAnswer": "var",
+        "yourAnswer": ""
+    },
+    {
+        "id": 2,
+        "question": "Which keyword provides block scope in JavaScript?",
+        "option": ["var", "let", "const", "function", "scope"],
+        "correctAnswer": "let",
+        "yourAnswer": ""
+    },
+    {
+        "id": 3,
+        "question": "Which method converts a JSON string into a JavaScript object?",
+        "option": ["JSON.parse()", "JSON.stringify()", "JSON.convert()", "parse.JSON()", "None"],
+        "correctAnswer": "JSON.parse()",
+        "yourAnswer": ""
+    },
+    {
+        "id": 4,
+        "question": "What does the '===' operator check?",
+        "option": ["Value only", "Type only", "Value and type", "Reference", "None"],
+        "correctAnswer": "Value and type",
+        "yourAnswer": ""
+    },
+    {
+        "id": 5,
+        "question": "Which of the following is NOT a JavaScript data type?",
+        "option": ["String", "Number", "Boolean", "Character", "Undefined"],
+        "correctAnswer": "Character",
+        "yourAnswer": ""
+    },
+    {
+        "id": 6,
+        "question": "How do you write a comment in JavaScript?",
+        "option": ["// comment", "# comment", "<!-- comment -->", "/* comment */", "-- comment"],
+        "correctAnswer": "// comment",
+        "yourAnswer": ""
+    },
+    {
+        "id": 7,
+        "question": "Which function is used to print content to the console?",
+        "option": ["print()", "console.print()", "console.log()", "log()", "display()"],
+        "correctAnswer": "console.log()",
+        "yourAnswer": ""
+    },
+    {
+        "id": 8,
+        "question": "Which of the following is used to define a constant in JavaScript?",
+        "option": ["var", "let", "const", "define", "final"],
+        "correctAnswer": "const",
+        "yourAnswer": ""
+    },
+    {
+        "id": 9,
+        "question": "What will typeof null return?",
+        "option": ["null", "object", "undefined", "number", "boolean"],
+        "correctAnswer": "object",
+        "yourAnswer": ""
+    },
+    {
+        "id": 10,
+        "question": "Which symbol is used for single-line comments?",
+        "option": ["//", "/*", "<!--", "#", "--"],
+        "correctAnswer": "//",
+        "yourAnswer": ""
+    },
+    {
+        "id": 11,
+        "question": "Which built-in method adds one or more elements to the end of an array?",
+        "option": ["push()", "pop()", "add()", "concat()", "append()"],
+        "correctAnswer": "push()",
+        "yourAnswer": ""
+    },
+    {
+        "id": 12,
+        "question": "What is the default value of an uninitialized variable in JavaScript?",
+        "option": ["null", "undefined", "0", "NaN", "false"],
+        "correctAnswer": "undefined",
+        "yourAnswer": ""
+    },
+    {
+        "id": 13,
+        "question": "How do you define an arrow function in JavaScript?",
+        "option": ["function => () {}", "() => {}", "=> function () {}", "() -> {}", "function() -> {}"],
+        "correctAnswer": "() => {}",
+        "yourAnswer": ""
+    },
+    {
+        "id": 14,
+        "question": "Which array method removes the last element of an array?",
+        "option": ["shift()", "pop()", "remove()", "delete()", "splice()"],
+        "correctAnswer": "pop()",
+        "yourAnswer": ""
+    },
+    {
+        "id": 15,
+        "question": "Which of the following is used to stop a loop in JavaScript?",
+        "option": ["exit", "stop", "break", "end", "halt"],
+        "correctAnswer": "break",
+        "yourAnswer": ""
+    }
+]
